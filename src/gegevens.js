@@ -35,7 +35,7 @@ export const translations = {
     navAbout: "Over ons",
     navContact: "Contact",
     bookNow: "Boek nu",
-    heroEyebrow: "Vier resorts · exclusief voor 25+",
+    heroEyebrow: "Vier resorts",
     heroTitle: "Ruimte om echt weg te zijn",
     heroCopy:
       "Vier bijzondere resorts, ieder met een eigen karakter. Vergelijk het aanbod en zie direct waar nog plaats is.",
@@ -64,7 +64,7 @@ export const translations = {
     navAbout: "About",
     navContact: "Contact",
     bookNow: "Book now",
-    heroEyebrow: "Four resorts · exclusively for guests 25+",
+    heroEyebrow: "Four resorts",
     heroTitle: "Space to truly get away",
     heroCopy:
       "Four distinctive resorts, each with its own character. Compare the selection and see where availability remains.",

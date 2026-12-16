@@ -22,7 +22,6 @@ export default function Home({ tekst }) {
         </aside>
       </section>
       <section className="trust-bar" aria-label="Belangrijkste voordelen">
-        <span>✓ 25+ doelgroep</span>
         <span>✓ Veilige reservering</span>
         <span>✓ Prijzen per week</span>
         <span>✓ Persoonlijke service</span>
