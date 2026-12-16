@@ -1,0 +1,345 @@
+/* Kleuren en instellingen */
+:root {
+  --ink: #13221e;
+  --forest: #173f35;
+  --cream: #f4f0e7;
+  --paper: #fbfaf6;
+  --gold: #b98b44;
+  --line: rgba(19, 34, 30, 0.14);
+  --muted: #65736e;
+}
+
+.delete-booking {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #b64c60;
+  border-radius: 8px;
+  background: #fff0f2;
+  color: #872c3d;
+  cursor: pointer;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f1f3ef;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Beheermenu */
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  display: flex;
+  width: 250px;
+  padding: 2rem;
+  color: white;
+  background: var(--forest);
+  flex-direction: column;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: white;
+  font-family: "Playfair Display", serif;
+  text-decoration: none;
+}
+
+.admin-brand span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  color: var(--ink);
+  background: #e8d2a9;
+  border-radius: 50%;
+}
+
+.admin-brand img {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 4rem;
+}
+
+.sidebar nav a {
+  padding: 0.8rem 1rem;
+  color: rgba(255, 255, 255, 0.65);
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar > p {
+  margin-top: auto;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+}
+
+main {
+  margin-left: 250px;
+  padding: 3rem clamp(1.5rem, 5vw, 5rem);
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-header p,
+.panel-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.admin-header h1 {
+  margin: 0.3rem 0 0;
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.admin-user {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  color: white;
+  background: var(--gold);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+/* Overzicht en tabellen */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2.5rem 0;
+}
+
+.stats article,
+.panel {
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.stats span,
+.stats small {
+  display: block;
+  color: var(--muted);
+}
+
+.stats strong {
+  display: block;
+  margin: 0.8rem 0 0.2rem;
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+
+.stats small {
+  font-size: 0.75rem;
+}
+
+.panel {
+  margin-bottom: 1rem;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.panel-heading h2 {
+  margin: 0.3rem 0 0;
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.panel-heading button {
+  padding: 0.7rem 1rem;
+  color: white;
+  background: var(--forest);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.empty-state {
+  padding: 2rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.resort-status-list {
+  display: grid;
+}
+
+.resort-status-list article {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.resort-status-list article:last-child {
+  border-bottom: 0;
+}
+
+.resort-status-list small {
+  display: block;
+  color: var(--muted);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.green {
+  background: #4c9f6d;
+}
+
+.amber {
+  background: #d59b42;
+}
+
+.red {
+  background: #bf5363;
+}
+
+/* Aanpassingen voor andere schermformaten */
+@media (max-width: 1000px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .sidebar {
+    position: static;
+    width: auto;
+  }
+
+  .sidebar nav {
+    margin-top: 1.5rem;
+  }
+
+  .sidebar > p {
+    display: none;
+  }
+
+  main {
+    margin: 0;
+    padding: 2rem 1rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header h1 {
+    font-size: 2.4rem;
+  }
+
+  .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+main.login {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #173f35;
+}
+.login form {
+  width: min(420px, 90vw);
+  padding: 36px;
+  border-radius: 20px;
+  background: #fbfaf6;
+}
+.login label,
+.login input {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+}
+.login input {
+  padding: 12px;
+  border: 1px solid #879990;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.login button,
+#logout {
+  background: #bd9245;
+  color: #14251e;
+  border: 0;
+  padding: 12px 25px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.login a {
+  color: #173f35;
+}
+.login [role="alert"] {
+  color: #902739;
+}

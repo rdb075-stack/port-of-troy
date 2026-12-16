@@ -1,0 +1,1 @@
+{"name":"port-of-troy","type":"module","private":true,"scripts":{"build":"vite build --outDir docs && node -e \"require('fs').writeFileSync('docs/.nojekyll','')\"","dev":"vite"},"dependencies":{"react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"vite":"^7.3.8"}}

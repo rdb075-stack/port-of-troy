@@ -1,0 +1,19 @@
+import { defineConfig } from "vite";
+export default defineConfig({
+  base: "./",
+  esbuild: { jsx: "automatic" },
+  build: {
+    rollupOptions: {
+      input: [
+        "index.html",
+        "resorts.html",
+        "boeken.html",
+        "contact.html",
+        "over.html",
+        "faciliteiten.html",
+        "aanbiedingen.html",
+        "admin.html",
+      ],
+    },
+  },
+});
